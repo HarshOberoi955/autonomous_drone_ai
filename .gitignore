@@ -1,0 +1,21 @@
+# Virtual Environment (Already in your file)
+venv/
+
+# AI Model Weights (CRITICAL: yolov8n.pt is massive, do not push to Git)
+*.pt
+*.onnx
+
+# Generated Simulation Files
+quadcopter.urdf
+
+# Python caching files
+__pycache__/
+*.pyc
+
+# Operating System temporary files
+.DS_Store
+Thumbs.db
+
+# User specific workspace settings
+.vscode/
+.idea/
